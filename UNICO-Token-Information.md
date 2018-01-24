@@ -15,13 +15,10 @@
 * Locked transfers (higher exclusivity)
 * Retrieve other ERC20 tokens sent to your token
 * Start own auction for selling the token
-* Special gift for the first token holder*
+* Special gift for the first token holder
+  - _If at least 5 bidders participate in the first auction, the first token holder will receive a special, gift sent to his postal address_
 * Verified Smart contract on EtherScan and GitHub
 * Possible further developments:
   * Possibility to receive special, personal offers
   * Apply for dedicated AirDrops and token Pre-Sales
   * Further vanity functions for social media
-
-## INTERACTING WITH THE TOKEN SMART CONTRACT
-
-## WHAT TO DO WHEN YOU WIN THE AUCTION
