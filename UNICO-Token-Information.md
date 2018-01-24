@@ -21,3 +21,7 @@
   * Possibility to receive special, personal offers
   * Apply for dedicated AirDrops and token Pre-Sales
   * Further vanity functions for social media
+
+## INTERACTING WITH THE TOKEN SMART CONTRACT
+
+## WHAT TO DO WHEN YOU WIN THE AUCTION
